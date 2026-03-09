@@ -1,0 +1,2 @@
+将端口修改为9000
+conf/nginx.conf目录下第46行listen 9001
